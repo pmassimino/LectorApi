@@ -1,0 +1,7 @@
+C:\Proyectos\LectorCheque\LectorApi\LectorApi\bin\Debug\LectorApi.dll
+C:\Proyectos\LectorCheque\LectorApi\LectorApi\bin\Debug\LectorApi.pdb
+C:\Proyectos\LectorCheque\LectorApi\LectorApi\bin\Debug\EpsonBankDriver.dll
+C:\Proyectos\LectorCheque\LectorApi\LectorApi\obj\Debug\LectorApi.dll
+C:\Proyectos\LectorCheque\LectorApi\LectorApi\obj\Debug\LectorApi.pdb
+C:\Proyectos\LectorCheque\LectorApi\LectorApi\bin\Debug\LectorApi.tlb
+C:\Proyectos\LectorCheque\LectorApi\LectorApi\obj\Debug\LectorApi.csprojResolveAssemblyReference.cache

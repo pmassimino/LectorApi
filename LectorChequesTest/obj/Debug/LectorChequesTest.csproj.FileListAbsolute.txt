@@ -1,0 +1,12 @@
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\bin\Debug\LectorChequesTest.exe.config
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\bin\Debug\LectorChequesTest.exe
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\bin\Debug\LectorChequesTest.pdb
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\bin\Debug\LectorApi.dll
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\bin\Debug\EpsonBankDriver.dll
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\bin\Debug\LectorApi.pdb
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\obj\Debug\LectorChequesTest.csprojResolveAssemblyReference.cache
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\obj\Debug\LectorChequesTest.Form1.resources
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\obj\Debug\LectorChequesTest.Properties.Resources.resources
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\obj\Debug\LectorChequesTest.csproj.GenerateResource.Cache
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\obj\Debug\LectorChequesTest.exe
+C:\Proyectos\LectorCheque\LectorApi\LectorChequesTest\obj\Debug\LectorChequesTest.pdb
